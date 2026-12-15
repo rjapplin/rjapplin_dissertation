@@ -352,7 +352,7 @@ distribution is provided below to offer additional context
 for interpreting the near-zero aggregated estimate.
 
 <p align="center">
-  <img src="errata/figures/rc_histogram.png"
+  <img src="figures/rc_histogram.png"
        width="700"
        alt="Distribution of random coefficient estimates">
 </p>
