@@ -335,6 +335,49 @@ their computation. No changes to the reported numerical
 results or underlying estimation procedures are required.
 
 
+#### Distribution of Random Coefficient Estimates
+
+**Date added:** December 15, 2026
+
+**Location:** Chapter 2, discussion of subbagging and
+random coefficient estimates.
+
+**Clarification:** In addition to examining the aggregated
+parameter estimates, I examined the empirical distribution
+of the estimated random coefficient parameter, $\sigma_p$,
+across the 100 individual subbagging iterations.
+
+Although not presented in the original dissertation, this
+distribution is provided below to offer additional context
+for interpreting the near-zero aggregated estimate.
+
+<p align="center">
+  <img src="errata/figures/rc_histogram.png"
+       width="700"
+       alt="Distribution of random coefficient estimates">
+</p>
+
+<p align="center">
+  <em>Figure C2.1. Empirical distribution of random
+  coefficient estimates across subbagging iterations.</em>
+</p>
+
+The individual parameter estimates are tightly concentrated
+around zero, with all estimates falling within approximately
+-0.0003 and 0.0004. Thus, the near-zero aggregated estimate
+is not an artifact of averaging large positive and negative
+parameter estimates.
+
+**Implications:** The empirical distribution provides
+additional support for the interpretation of the aggregated
+estimate presented in the dissertation. While this does
+not establish that the true population parameter is zero,
+it demonstrates that the negligible magnitude of the
+aggregated estimate is a feature shared by the individual
+estimates rather than merely a consequence of aggregation.
+
+
+
 ### Chapter 3
 
 No entries at this time.
