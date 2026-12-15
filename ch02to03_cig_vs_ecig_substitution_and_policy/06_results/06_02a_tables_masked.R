@@ -324,7 +324,7 @@ dbReadTable(results2, "counterfactuals_all_metrics") %>%
   t() %>%
   as.data.frame()
 
-#NJOY Aquisition----------------------------------------------------------------
+#Brand Aquisition----------------------------------------------------------------
 dbReadTable(results2, "ma_counterfactuals") %>%
   inner_join(
     sdf2 %>% select(brand, category) %>% distinct(),
