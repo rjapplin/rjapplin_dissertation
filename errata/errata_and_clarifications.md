@@ -378,6 +378,57 @@ estimates rather than merely a consequence of aggregation.
 
 
 
+#### Sensitivity to Instrument Selection and Sample Composition
+
+**Date added:** December 15, 2026
+
+**Location:** Page 119, discussion of sensitivity to
+instrument selection.
+
+**Clarification:** The sensitivity exercise described
+in the dissertation involved 1,000 iterations, with
+variation in both the composition of the estimation
+sample and the selection of instruments. Each iteration
+involved randomly sampling 10,000 markets and randomly
+selecting a combination of instruments.
+
+The discussion in the original dissertation focuses on
+estimates falling between the 10th and 90th percentiles
+of the resulting empirical distribution. The complete,
+untrimmed distribution is presented below.
+
+<p align="center">
+  <img src="figures/iv_boxplot.png"
+       width="700"
+       alt="Untrimmed distribution of price coefficient estimates">
+</p>
+
+<p align="center">
+  <em>Figure C2.2. Empirical distribution of price
+  coefficient estimates across randomized estimation
+  samples and instrument combinations, without trimming.</em>
+</p>
+
+The presence of extreme estimates motivates the focus
+on the central portion of the distribution in the
+original dissertation. Because both sample composition
+and instrument selection vary across iterations, the
+dispersion of the estimates cannot be attributed
+exclusively to either source of variation.
+
+**Implications:** This exercise is intended as a joint
+sensitivity diagnostic rather than a formal test of
+instrument validity. Although the central tendency of
+the distribution is consistent with a negative price
+coefficient, the exercise also illustrates the potential
+for substantial estimation instability under certain
+combinations of samples and instruments.
+
+The supplementary figure provides a more complete
+representation of the empirical distribution underlying
+the discussion in the original dissertation.
+
+
 ### Chapter 3
 
 No entries at this time.
